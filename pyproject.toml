@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cctests"
+version = "0.1.0"
+description = "Statistical tests for detecting stimulus-responsive neurons (Darcher et al., 2026)"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "pyyaml",
+    "zetapy==3.2.3",
+    "joblib",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+parquet = ["pyarrow"]
+plot = ["matplotlib", "seaborn"]
+
+[tool.setuptools]
+package-dir = { cctests = "python" }
+packages = ["cctests", "cctests.statistical_tests", "cctests.utils"]
+
+[tool.setuptools.package-data]
+cctests = ["configs/*.yaml"]

@@ -1,0 +1,47 @@
+# ResponseConfig.yaml
+
+# =========================
+# Time parameters
+# =========================
+segment_min_time: -2
+segment_max_time: 2
+
+baseline_T_on: -1
+baseline_T_off: 0
+
+stimulus_T_on: 0
+stimulus_T_off: 1
+
+stimulus_window_of_interest_on: 0.1
+stimulus_window_of_interest_off: 0.9
+
+bin_width: 0.05
+dt: 0.001
+
+
+# =========================
+# Analysis parameters
+# =========================
+
+# Test options:
+#   - binwise_permutation_test
+#   - binwise_rank_sum
+#   - binwise_signed_rank
+#   - median_number_of_spikes_test
+#   - paired_permutation_test 
+#   - zeta_test
+test_name: binwise_permutation_test
+
+alpha: 0.05
+
+
+# =========================
+# Surrogate-specific parameters
+# =========================
+num_permutations: 10000
+num_smooth_bins: 5
+
+# =========================
+# Debugging
+# =========================
+debug: false

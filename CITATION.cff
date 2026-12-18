@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "A comparative study of statistical tests for detecting stimulus-responsive neurons"
+authors:
+  - given-names: Alana
+    family-names: Darcher
+    email: alana.darcher@ukbonn.de
+    orcid: "https://orcid.org/0000-0001-9048-9732"
+    affiliation: "Department of Epileptology, University Hospital Bonn, Bonn, Germany"
+  - given-names: Lukas
+    family-names: Kunz
+    orcid: "https://orcid.org/0000-0002-0665-7703"
+    affiliation: "Department of Epileptology, University Hospital Bonn, Bonn, Germany"
+  - given-names: Florian
+    family-names: Mormann
+    orcid: "https://orcid.org/0000-0003-1305-8028"
+    affiliation: "Department of Epileptology, University Hospital Bonn, Bonn, Germany"
+  - given-names: Tim A.
+    family-names: Guth
+    email: tim.guth@ukbonn.de
+    orcid: "https://orcid.org/0000-0001-7041-8806"
+    affiliation: "Department of Epileptology, University Hospital Bonn, Bonn, Germany"
+keywords:
+  - single-neuron recordings
+  - human electrophysiology
+  - stimulus-responsive neurons
+  - statistical tests
+license: MIT

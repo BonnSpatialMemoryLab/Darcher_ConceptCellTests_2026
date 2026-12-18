@@ -1,0 +1,51 @@
+# matlab
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+*.mex*
+*.p
+*.slxc
+*.mdl.r*
+*.slx.r*
+*.suo
+*.user
+*.userprefs
+*.log
+
+# windows/mac noise
+Thumbs.db
+.DS_Store
+
+# editors
+.vscode/
+.idea/
+
+# ignore legacy matlab code
+matlab/old/
+python/check_against_matlab.ipynb
+python/run_dataset.ipynb
+python/results/dataset_run_30.parquet
+python/statistical_tests/__pycache__/binwise_rank_sum.cpython-313.pyc
+python/statistical_tests/__pycache__/binwise_permutation_test.cpython-313.pyc
+python/statistical_tests/__pycache__/binwise_signed_rank.cpython-313.pyc
+python/statistical_tests/__pycache__/binwise_permutation_test.cpython-313.pyc
+python/statistical_tests/__pycache__/binwise_permutation_test.cpython-313.pyc
+
+dev/*
+python/dev/*
+python/dev_median.ipynb
+python/dev_run_dataset.ipynb
+python/dev_paired_permutation_test.ipynb
+
+
+matlab/zetatest/*
+# python packaging / outputs
+*.egg-info/
+build/
+__pycache__/
+/results/
+
+/figures/
+example_responses/*/test_results/

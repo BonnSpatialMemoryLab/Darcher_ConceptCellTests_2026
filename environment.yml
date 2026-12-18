@@ -1,0 +1,23 @@
+# Create:   conda env create -f environment.yml
+# Activate: conda activate concept-cell-tests
+name: concept-cell-tests
+channels:
+  - conda-forge
+  - nodefaults             # ignore the `defaults` channel from users' .condarc
+dependencies:
+  - python=3.13            
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - pyarrow
+  - pyyaml               
+  - joblib
+  - tqdm
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - ipykernel
+  - pip:
+      - zetapy==3.2.3
+      - -e .               # installs this repo's python/ code as the `cctests` package
